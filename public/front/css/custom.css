@@ -1,0 +1,152 @@
+/* ===================================================== */
+/* IMAGES STYLING
+   - Featured, single, post images
+===================================================== */
+.featured-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: calc(0.24rem - 1px);
+}
+
+.single-img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: calc(0.24rem - 1px);
+}
+
+.post-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: calc(0.24rem - 1px);
+}
+
+/* Card height fix */
+.card-height {
+    height: 265px;
+    position: relative;
+}
+
+/* =============================== */
+/* NAVIGATION / GENERAL STYLING
+===================================================== */
+.unstyle-category {
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+    /* scroll smooth */
+}
+
+.logo-navbar {
+    height: 40px;
+    transform: scale(1.5);
+    transform-origin: left center;
+}
+
+.navbar-brand {
+    line-height: 1;
+    padding: 0;
+}
+
+/* =============================== */
+/* CAROUSEL STYLING
+   - Home carousel & default carousel
+===================================================== */
+
+/* HOME CAROUSEL */
+.carousel-home .carousel-item img {
+    height: 700px;
+    object-fit: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+/* DEFAULT CAROUSEL (halaman lain) */
+.carousel-default {
+    margin-top: 78px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.carousel-default .carousel-item img {
+    height: 470px;
+    object-fit: cover;
+    position: relative;
+}
+
+/* CAPTION */
+.carousel-caption {
+    position: absolute;
+    z-index: 2;
+}
+
+.carousel-home .carousel-caption {
+    bottom: 10%;
+}
+
+/* GRADIENT OVERLAY untuk carousel */
+.carousel-item::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+    pointer-events: none;
+    border-bottom-left-radius: inherit;
+    border-bottom-right-radius: inherit;
+    z-index: 1;
+}
+
+/* Pagination Info (opsional) */
+.pagination-info {
+    margin-right: 20px;
+}
+
+/* =============================== */
+/* MOBILE RESPONSIVE
+===================================================== */
+@media (max-width: 767px) {
+    html, body {
+        overflow-x: hidden;
+    }
+
+    /* Carousel responsive height */
+    .carousel-home .carousel-item img {
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .carousel-default .carousel-item img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    /* Caption tampil di HP */
+    .carousel-caption {
+        display: block !important;
+        bottom: 5%;
+        padding: 0 10px;
+        font-size: 0.9rem;
+        text-align: left;
+    }
+
+    .carousel-caption h1,
+    .carousel-caption h3 {
+        font-size: 1rem;
+        line-height: 1.2;
+    }
+
+    /* Overlay gradient lebih tinggi agar teks terbaca */
+    .carousel-item::after {
+        height: 40%;
+    }
+
+    .carousel-default {
+        margin-top: 0px;
+    }
+}

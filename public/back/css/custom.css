@@ -1,0 +1,134 @@
+/* Placeholder image style dengan ukuran font sedang dan mencegah seleksi teks */
+.bd-placeholder-img {
+    font-size: 1.125rem;
+    text-anchor: middle;
+    /* untuk elemen SVG */
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+}
+
+/* Ukuran font lebih besar untuk placeholder di layar berukuran minimal 768px */
+@media (min-width: 768px) {
+    .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+    }
+}
+
+/* Elemen pembatas horizontal dengan tinggi 3rem dan efek bayangan */
+.b-example-divider {
+    height: 3rem;
+    background-color: rgba(0, 0, 0, .1);
+    /* abu transparan */
+    border: solid rgba(0, 0, 0, .15);
+    /* border abu transparan */
+    border-width: 1px 0;
+    /* hanya border atas dan bawah */
+    box-shadow:
+        inset 0 .5em 1.5em rgba(0, 0, 0, .1),
+        /* bayangan dalam besar */
+        inset 0 .125em .5em rgba(0, 0, 0, .15);
+    /* bayangan dalam kecil */
+}
+
+/* Elemen pembatas vertikal (garis vertikal) dengan lebar tetap dan tinggi penuh */
+.b-example-vr {
+    flex-shrink: 0;
+    /* mencegah elemen mengecil di flex container */
+    width: 1.5rem;
+    height: 100vh;
+    /* setinggi viewport */
+}
+
+/* Untuk ikon SVG (biasanya Bootstrap Icons), agar warnanya mengikuti teks */
+.bi {
+    vertical-align: -.125em;
+    /* sedikit naik agar sejajar dengan teks */
+    fill: currentColor;
+    /* warna ikon mengikuti warna teks */
+}
+
+/* Container scroll horizontal untuk navigasi */
+.nav-scroller {
+    position: relative;
+    z-index: 2;
+    height: 2.75rem;
+    /* tinggi tetap */
+    overflow-y: hidden;
+    /* sembunyikan scroll vertikal */
+}
+
+/* Isi dari nav-scroller, berupa navigasi horizontal */
+.nav-scroller .nav {
+    display: flex;
+    /* gunakan flexbox */
+    flex-wrap: nowrap;
+    /* jangan bungkus ke baris berikutnya */
+    padding-bottom: 1rem;
+    margin-top: -1px;
+    overflow-x: auto;
+    /* scroll horizontal jika melebar */
+    text-align: center;
+    white-space: nowrap;
+    /* jangan pecah baris */
+    -webkit-overflow-scrolling: touch;
+    /* scroll halus di iOS */
+}
+
+/* Tambahan: mengubah background halaman menjadi putih */
+body {
+    background-color: #ffffff;
+    /* putih */
+}
+
+.text-wrap {
+    max-width: 200px;
+    /* Atur sesuai lebar kolom */
+    word-wrap: break-word;
+    /* Memaksa teks panjang turun ke baris berikutnya */
+    white-space: normal;
+    /* Pastikan teks bisa wrap */
+}
+
+.table-center td,
+.table-center {
+    text-align: center;
+    /* Horizontal center */
+    vertical-align: middle;
+    /* Vertikal center */
+}
+
+.desc-box {
+    max-height: 500px;
+    /* batasi tinggi, bikin scroll kalau kepanjangan */
+    overflow-y: auto;
+    /* scroll vertikal */
+    overflow-x: hidden;
+    /* cegah scroll horizontal */
+    white-space: normal;
+    /* biar teks bisa turun ke bawah */
+    word-wrap: break-word;
+    /* pecah kata panjang */
+    overflow-wrap: break-word;
+    /* versi modern */
+    word-break: break-word;
+    /* fallback tambahan */
+    padding: 4px;
+    /* biar isi ga nempel ke tepi */
+}
+
+/* Biar gambar, tabel, iframe di dalam deskripsi ikut responsive */
+.desc-box img,
+.desc-box video,
+.desc-box iframe,
+.desc-box table {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+}
+
+/* Kalau ada <pre> atau <code> panjang */
+.desc-box pre {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
